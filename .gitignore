@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+lib/
+
+# Next.js build output
+.next/
+out/
+
+# Foundry build output and cache
+contracts/out/
+contracts/cache/
+contracts/broadcast/
+
+# Environment variables
+.env
+.env.local
+.env.production
+contracts/.env
+
+# IDE / OS specific files
+.DS_Store
+.vscode/
